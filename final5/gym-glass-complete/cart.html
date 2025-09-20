@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Cart • GymGlass</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body class="page-cart">
+  <header class="nav-wrap glass">
+    <div class="nav-inner container">
+      <a class="logo" href="home.html">GymGlass</a>
+      <nav class="main-nav">
+        <a href="home.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="cart.html" class="active">Cart</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="darkToggleCart" class="btn tiny">Dark</button>
+        <a class="btn outline" href="#" onclick="logout()">Logout</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="cart-hero">
+      <h1>Your Cart</h1>
+      <p class="muted">Review items, update quantities or remove before checkout (demo).</p>
+    </section>
+
+    <section id="cartContainer" class="cart-container"></section>
+
+    <div class="cart-summary glass">
+      <div>
+        <h3>Order Summary</h3>
+        <p class="muted" id="cartCountText">Items: 0</p>
+      </div>
+      <div class="total">
+        <div>Total</div>
+        <div class="price" id="cartTotal">$0.00</div>
+      </div>
+      <div style="margin-top:12px">
+        <button class="btn primary" id="checkoutBtn">Checkout (Demo)</button>
+        <button class="btn outline" id="clearCartBtn" style="margin-left:8px">Clear Cart</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer glass">
+    <div class="container">© 2025 GymGlass • Demo Checkout</div>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
